@@ -1,0 +1,219 @@
+[24-Sep-2025 22:01:19 Europe/Berlin] Erro SQL ao inserir OSM: Array
+(
+    [0] => Array
+        (
+            [0] => 22007
+            [SQLSTATE] => 22007
+            [1] => 242
+            [code] => 242
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+        )
+
+    [1] => Array
+        (
+            [0] => 01000
+            [SQLSTATE] => 01000
+            [1] => 3621
+            [code] => 3621
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+        )
+
+)
+
+[25-Sep-2025 13:57:42 Europe/Berlin] Erro SQL ao inserir OSM: Array
+(
+    [0] => Array
+        (
+            [0] => 23000
+            [SQLSTATE] => 23000
+            [1] => 515
+            [code] => 515
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Não é possível inserir o valor NULL na coluna 'TipoManutencao', tabela 'dbkalpa.dbo.tbl_OSM'; a coluna não permite nulos. Falha em INSERT.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Não é possível inserir o valor NULL na coluna 'TipoManutencao', tabela 'dbkalpa.dbo.tbl_OSM'; a coluna não permite nulos. Falha em INSERT.
+        )
+
+    [1] => Array
+        (
+            [0] => 01000
+            [SQLSTATE] => 01000
+            [1] => 3621
+            [code] => 3621
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+        )
+
+)
+
+[25-Sep-2025 14:13:22 Europe/Berlin] Dados recebidos - Data: 2025-09-25T09:12, Tipo: Corretiva, Área: Informática, Máquina: 74, Descrição: TELA AZUL E TELA PRETA., Solicitante: 126
+[25-Sep-2025 14:13:22 Europe/Berlin] Erro SQL: Array
+(
+    [0] => Array
+        (
+            [0] => 22007
+            [SQLSTATE] => 22007
+            [1] => 242
+            [code] => 242
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+        )
+
+    [1] => Array
+        (
+            [0] => 01000
+            [SQLSTATE] => 01000
+            [1] => 3621
+            [code] => 3621
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+        )
+
+)
+
+[25-Sep-2025 14:13:23 Europe/Berlin] Dados recebidos - Data: 2025-09-25T09:12, Tipo: Corretiva, Área: Informática, Máquina: 74, Descrição: TELA AZUL E TELA PRETA., Solicitante: 126
+[25-Sep-2025 14:13:23 Europe/Berlin] Erro SQL: Array
+(
+    [0] => Array
+        (
+            [0] => 22007
+            [SQLSTATE] => 22007
+            [1] => 242
+            [code] => 242
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+        )
+
+    [1] => Array
+        (
+            [0] => 01000
+            [SQLSTATE] => 01000
+            [1] => 3621
+            [code] => 3621
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+        )
+
+)
+
+[25-Sep-2025 14:13:24 Europe/Berlin] Dados recebidos - Data: 2025-09-25T09:12, Tipo: Corretiva, Área: Informática, Máquina: 74, Descrição: TELA AZUL E TELA PRETA., Solicitante: 126
+[25-Sep-2025 14:13:24 Europe/Berlin] Erro SQL: Array
+(
+    [0] => Array
+        (
+            [0] => 22007
+            [SQLSTATE] => 22007
+            [1] => 242
+            [code] => 242
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+        )
+
+    [1] => Array
+        (
+            [0] => 01000
+            [SQLSTATE] => 01000
+            [1] => 3621
+            [code] => 3621
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+        )
+
+)
+
+[25-Sep-2025 14:13:30 Europe/Berlin] Dados recebidos - Data: 2025-09-25T09:12, Tipo: Corretiva, Área: Informática, Máquina: 74, Descrição: TELA AZUL E TELA PRETA., Solicitante: 126
+[25-Sep-2025 14:13:30 Europe/Berlin] Erro SQL: Array
+(
+    [0] => Array
+        (
+            [0] => 22007
+            [SQLSTATE] => 22007
+            [1] => 242
+            [code] => 242
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+        )
+
+    [1] => Array
+        (
+            [0] => 01000
+            [SQLSTATE] => 01000
+            [1] => 3621
+            [code] => 3621
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+        )
+
+)
+
+[25-Sep-2025 15:17:06 Europe/Berlin] Dados recebidos: Array
+(
+    [dataHora] => 2025-09-25T10:08
+    [tipo] => Corretiva
+    [area] => Informática
+    [identificacao] => Teste E
+    [maquina] => 78
+    [descricao] => TELA AZUL E TELA PRETA
+    [solicitante] => 126
+    [dataInicio] => 
+    [acoesTomadas] => 
+    [pecasTrocadas] => 
+    [dataTermino] => 
+    [dataAceite] => 
+    [atendente] => 
+    [ordemCompra] => 
+    [previsaoTermino] => 
+)
+
+[25-Sep-2025 15:17:06 Europe/Berlin] Erro em salvar-novasolicitacao.php: Erro ao executar query: Array
+(
+    [0] => Array
+        (
+            [0] => 42S22
+            [SQLSTATE] => 42S22
+            [1] => 207
+            [code] => 207
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Nome de coluna 'Status' inválido.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Nome de coluna 'Status' inválido.
+        )
+
+)
+
+[25-Sep-2025 15:51:01 Europe/Berlin] Executando query: INSERT INTO dbo.TBL_OSM 
+            (DtIncl, TipoServico, DescProblema, CodMaquina, CodUsuario, Opcao, CodEmpresa, Identificacao, Recusado) 
+            OUTPUT INSERTED.CodOsm 
+            VALUES (GETDATE(), ?, ?, ?, ?, ?, 1, ?, 0)
+[25-Sep-2025 15:51:01 Europe/Berlin] Params: Array
+(
+    [0] => 3
+    [1] => TELA AZUL E PRETA
+    [2] => 74
+    [3] => 126
+    [4] => 0
+    [5] => OSM-20250925-1050
+)
+
+[25-Sep-2025 15:51:01 Europe/Berlin] Erro em salvar-novasolicitacao.php: Erro ao executar query: Array
+(
+    [0] => Array
+        (
+            [0] => 23000
+            [SQLSTATE] => 23000
+            [1] => 515
+            [code] => 515
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Não é possível inserir o valor NULL na coluna 'TipoManutencao', tabela 'dbkalpa.dbo.tbl_OSM'; a coluna não permite nulos. Falha em INSERT.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Não é possível inserir o valor NULL na coluna 'TipoManutencao', tabela 'dbkalpa.dbo.tbl_OSM'; a coluna não permite nulos. Falha em INSERT.
+        )
+
+    [1] => Array
+        (
+            [0] => 01000
+            [SQLSTATE] => 01000
+            [1] => 3621
+            [code] => 3621
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A instrução foi finalizada.
+        )
+
+)
+

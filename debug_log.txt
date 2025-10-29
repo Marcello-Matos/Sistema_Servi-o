@@ -1,0 +1,36 @@
+---- Requisição Recebida em: 2025-09-24 21:53:30 ----
+Conteúdo de $_POST: Array
+(
+    [dataHora] => 2025-09-24T16:52
+    [tipo] => Corretiva
+    [area] => Informática
+    [maquina] => 39
+    [descricao] => TELA PRETA E AZUL.
+    [solicitante] => 
+)
+
+
+---- Requisição Recebida em: 2025-09-24 21:53:46 ----
+Conteúdo de $_POST: Array
+(
+    [dataHora] => 2025-09-24T16:52
+    [tipo] => Corretiva
+    [area] => Informática
+    [maquina] => 39
+    [descricao] => TELA PRETA E AZUL.
+    [solicitante] => 
+)
+
+
+---- Requisição Recebida em: 2025-09-24 21:58:31 ----
+Conteúdo de $_POST: Array
+(
+    [dataHora] => 2025-09-24T16:52
+    [tipo] => Corretiva
+    [area] => Informática
+    [maquina] => 39
+    [descricao] => TELA PRETA E AZUL.
+    [solicitante] => 126
+)
+
+
